@@ -1,6 +1,6 @@
 # Hi, I'm Jorge Villa
 
-Computer science student at **FIB-UPC** in Barcelona, focused on **data, machine learning and cybersecurity**.
+Computer science student at **FIB-UPC** in Barcelona, focused on **machine learning and cybersecurity**.
 
 ## Projects
 
